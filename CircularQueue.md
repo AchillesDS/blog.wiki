@@ -1,5 +1,7 @@
 
-`/**循环队列 */
+```
+
+/**循环队列 */
 class MyCircularQueue {
     /**初始化队列容量 */
     constructor(capacity) {
@@ -58,4 +60,4 @@ class MyCircularQueue {
     isFull() {
         return this.head == (this.tail + 1) % this.cap;
     }
-}`
+}
